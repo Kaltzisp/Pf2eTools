@@ -1,0 +1,2367 @@
+{
+	"feat": [
+		{
+			"name": "Advanced Domain Spirit",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"level": 10,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Domain Spirit|LODM}",
+			"entries": [
+				"Your connection with your domain spirit has deepened. You gain the advanced domain spell from the domain granted by your domain spirit."
+			]
+		},
+		{
+			"name": "Aura Enhancement",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"You've enhanced your training with your battle magic, allowing you access to a more potent divine font. Add {@spell benediction|LODM} and {@spell malediction|LODM} to the spells you can prepare with your additional slots from your divine font. These spells are also battle auras."
+			]
+		},
+		{
+			"name": "Aura Expertise",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"activity": {
+				"number": 1,
+				"unit": "free"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"trigger": "Your turn begins.",
+			"entries": [
+				"You've become so accustomed to maintaining your battle auras that it's become second nature to you. You immediately gain the effects of the {@action Sustain|PC1} action for one of your battle auras."
+			]
+		},
+		{
+			"name": "Basic Rivethun Spellcasting",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Involutionist Dedication|LODM}",
+			"entries": [
+				"You gain the basic spellcasting benefits. Each time you gain a spell slot of a new rank from the {@feat Rivethun Involutionist Dedication|LODM|Rivethun involutionist} archetype, add a common {@trait divine} spell of the appropriate rank, another appropriate {@trait divine} spell you learned or discovered, or any other {@trait divine} spell to which you have access, to your repertoire."
+			],
+			"leadsTo": [
+				"Expert Rivethun Spellcasting|LODM"
+			]
+		},
+		{
+			"name": "Battle Harbinger Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype",
+				"class",
+				"dedication"
+			],
+			"prerequisites": "battle creed",
+			"entries": [
+				"You have trained extensively in combat, battlefield tactics, and stamina, focusing on being an exceptional warrior for your faith in exchange for less time studying the traditional spells and scriptures. You become trained in your choice of {@skill Athletics|PC1} or {@skill Acrobatics|PC1}, if you are already trained in both skills, you instead become trained in another skill of your choice. You gain the {@feat Toughness|PC1} general feat. If you already have this feat, you gain another general feat of your choice."
+			],
+			"leadsTo": [
+				"Aura Enhancement|LODM",
+				"Aura Expertise|LODM",
+				"Creed Magic|LODM",
+				"Exigent Aura|LODM",
+				"Harbinger's Armament|LODM",
+				"Harbinger's Protection|LODM",
+				"Live the Creed|LODM",
+				"Tandem Auras|LODM",
+				"Tandem Onslaught|LODM"
+			]
+		},
+		{
+			"name": "Celestial Form",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 18,
+			"traits": [
+				"champion"
+			],
+			"prerequisites": "holy",
+			"entries": [
+				"You take on a {@trait celestial} countenance, gaining the features of a type of celestial who serves your deity; for example, as an angel, you gain a halo and feathery wings. You gain a fly Speed equal to your Speed. You gain {@ability darkvision} if you don't already have it, and you gain the {@trait celestial} trait and the trait appropriate to the type of servitor you've become (archon, angel, or azata, for example)."
+			]
+		},
+		{
+			"name": "Challenge Insight",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"activity": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype",
+				"auditory"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"trigger": "A creature you can see Casts a Spell that is from the divine or occult tradition.",
+			"requirements": "The triggering caster must be able to hear and understand you.",
+			"entries": [
+				"Your deep grasp of the mystical lets you know exactly what to say to make others doubt how well they understand the source of their own power. Attempt a {@quickref counteract||3|counteracting} check against the triggering spell. Your counteract rank is half your level rounded up. You use your {@skill Occultism|PC1} modifier as your counteract modifier if the triggering spell is from the occult tradition, or your {@skill Religion|PC1} modifier if the triggering spell is from the divine tradition. If you successfully counteract the spell, the caster becomes {@condition stupefied|PC1|stupefied 1} until the end of their next turn."
+			]
+		},
+		{
+			"name": "Chastise",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"sanctified"
+			],
+			"prerequisites": "{@feat Fear of God|LODM}",
+			"entries": [
+				"With but a mere word from your deity, you exploit a foe's fear to see their inner being brought low. You chastise the spirit of a foe within 30 feet that has the {@condition frightened|PC1} condition. The target must attempt a Will saving throw against the higher of your class DC or spell DC. The target is then temporarily immune for 1 hour.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes 2 {@condition persistent damage|PC1|persistent spirit damage}. The first time the creature fails their flat check to recover from this, the {@condition persistent damage|PC1|persistent spirit damage} doubles."
+						],
+						"Failure": [
+							"The target takes 4 {@condition persistent damage|PC1|persistent spirit damage}. The first time the creature fails their flat check to recover from this, the {@condition persistent damage|PC1|persistent spirit damage} doubles."
+						],
+						"Critical Failure": [
+							"The target takes 6 {@condition persistent damage|PC1|persistent spirit damage}. The first time the creature fails their flat check to recover from this, the {@condition persistent damage|PC1|persistent spirit damage} doubles."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Consult the Spirits",
+			"add_hash": "Rivethun Emissary",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype",
+				"exploration"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You spend 1 hour communing with powerful spirits of the world to gain insight, information, or advice. Select advice or answers.",
+				"If you selected advice, choose a particular goal or activity you plan to engage in today, or an event you might expect to happen today. The spirits share with you a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.",
+				"If you selected answers, ask two clear and concise questions. The spirits answer your questions. If the question is easy for the spirits to answer accurately, they answer clearly. Otherwise, they answer cryptically, often in the form of a rhyme or omen.",
+				"Regardless of your choice, the spirits additionally bless you, granting you a +1 status bonus with a skill that the spirits believe will be of use to you today. The GM selects this skill on behalf of the spirits. This bonus lasts until the end of the day."
+			],
+			"leadsTo": [
+				"Embolded with Glorious Purpose|LODM"
+			]
+		},
+		{
+			"name": "Creed Magic",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"You've expanded your divine capabilities, granting you magic that better supports your combat focus. You gain two special 2nd-rank creed spell slots, which can be used to prepare {@spell resist energy|PC1}, {@spell see the unseen|PC1}, {@spell sure strike|PC1}, and {@spell water breathing|PC1} as {@trait divine} spells. At 10th level, the extra slots increase to 3rd rank and you add {@spell haste|PC1} and {@spell heroism|PC1} to the spells you can prepare in your creed spell slots. At 14th level, the extra slots increase to 4th rank and you add {@spell fly|PC1} and {@spell unfettered movement|PC1}."
+			]
+		},
+		{
+			"name": "Cursebreaker",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"level": 10,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"healing",
+				"manipulate"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"Using various implements and esoteric methods, you can attempt to remove a curse from an unfortunate victim. It takes 10 minutes to perform these rites on a willing creature, who must remain within your reach the entire time. Attempt to {@quickref counteract||3|counteracting} one {@trait curse} afflicting the creature; your counteract rank is half your level rounded up, and you use either your {@skill Occultism|PC1} or {@skill Religion|PC1} modifier as your counteract modifier. If the afflicted creature or the individual who placed the curse on the afflicted creature is the target of your active investigation through {@action Pursue a Lead|APG}, you gain a +1 circumstance bonus to this counteract check. If the curse comes from a {@trait cursed} item or other external source, a success indicates that the target creature can rid itself of the {@trait cursed} item, but it doesn't remove the curse from the item."
+			]
+		},
+		{
+			"name": "Declare Anathema",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"curse",
+				"divine"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"interval": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You declare a creature you are aware of within 30 feet anathema, causing their friends and strangers to shy away from them. Attempt a {@skill Religion|PC1} check against the target's Will DC.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"Any creature that attempts to target the anathema creature with a beneficial effect must succeed at a DC {@flatDC 5} flat check or the action is disrupted. This curse remains until removed by {@spell cleanse affliction|PC1} or a similar effect, or an {@ritual atone|PC1} ritual. In addition, the creature gains weakness 10 to {@trait spirit} damage for 1 minute."
+						],
+						"Success": [
+							"As critical success, but the curse lasts for 1 minute."
+						],
+						"Failure": [
+							"As critical success, but the curse lasts for 1 round and the target doesn't gain weakness to spirit damage."
+						],
+						"Critical Failure": [
+							"The target is unaffected."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Defy Sorrow",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"level": 10,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"trigger": "You're dealt mental damage or spirit damage or you fail or critically fail a saving throw against a {@trait mental} effect.",
+			"entries": [
+				"You draw on this spiritual pain to push your body to greater heights. You gain the {@condition quickened|PC1} condition until the end of your next turn. You can use the extra action only to {@action Step|PC1} or {@action Stride|PC1}."
+			]
+		},
+		{
+			"name": "Deific Font",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"Your life force can fuel the stuff of miracles. You become {@condition drained|PC1|drained 1} or increase the value of your {@condition drained|PC1} condition by 1 if you already have the {@condition drained|PC1} condition. Before the end of your next turn, if you {@action Cast a Spell} of 4th rank or lower, you don't expend the spell's slot when you cast it, or if you cast a {@trait focus|RoE} spell, it does not cost a Focus Point. The spell loses whatever tradition trait it would normally have and gains the {@trait divine} trait."
+			]
+		},
+		{
+			"name": "Dive of the Divine",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"sanctified"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}, fly Speed of at least 20 feet",
+			"requirements": "You are at least 20 feet above the ground.",
+			"entries": [
+				"You dive from the sky, bringing down the might of the divine with you. You {@action Fly|PC1} straight down, landing safely in the nearest unoccupied space directly below you. When you land, all creatures in a 10-foot emanation take {@damage 8d10} {@trait spirit} damage (basic Fortitude save against the higher of your class DC or spell DC). On a failure, the target is pushed 5 feet (or 10 feet on a critical failure).",
+				"At 20th level, the spirit damage increases to {@damage 10d10}."
+			]
+		},
+		{
+			"name": "Divine Presence",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"divine",
+				"stance"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"Your spirit becomes one with your deity, granting you the bearing of a god. As long as you are in this stance, you have a 5-foot emanation that has the {@trait aura} trait. Whenever you take an action, you can take it from your space or any space within the emanation as if it were the space you occupy. An enemy that ends its turn completely within the emanation is {@condition off-guard|PC1} to your Strikes. You can {@action Sustain|PC1} the emanation to increase its radius by 5 feet, up to a maximum of 15 feet."
+			]
+		},
+		{
+			"name": "Domain Embodiment",
+			"source": "LODM",
+			"remaster": true,
+			"page": 279,
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"Your deity contains multitudes, and you can express any aspect of them you desire. During your daily preparations, you can gain two initial or advanced domain spells from any of your deity's domains or alternate domains. You can cast these as innate spells until your next daily preparations.",
+				"Domain spells are a type of {@trait focus} spell. Casting any of your {@trait focus} spells costs you 1 Focus Point. The maximum number of Focus Points in your pool is equal to the number of {@trait focus} spells you know or 3, whichever is lower. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the {@action Refocus|PC1} activity to pray to your deity or do service toward their causes. Your domain spells are {@trait divine} spells. If you were not already, you become trained in spell attacks and spell DCs. Your spellcasting attribute for domain spells is Wisdom."
+			]
+		},
+		{
+			"name": "Domain Spirit",
+			"source": "LODM",
+			"remaster": true,
+			"page": 292,
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"exploration"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"entries": [
+				"You forge an intense spiritual bond of mutual trust and appreciation with a single spirit that you have already bonded with using Bond with Spirit. Forming this bond takes 24 hours of communion, during which time you must remain within 30 feet of the creature or within that terrain. If the creature is intelligent, this also requires that creature's consent, and that {@trait intelligent} creature can choose to sever this bond with you at any time as a free action, which has the {@trait concentrate} trait. This spirit is your domain spirit. The bond between you and your domain spirit is not weakened by time or distance, but you can only maintain one such bond at a time, regardless of how many bonded spirits you can maintain.",
+				"Select one domain related to your domain spirit. You always have the option to select the {@domain healing|PC1} or {@domain soul|LOGM} domain. If your spirit is a creature, select your domain from the following: {@domain ambition|PC1}, {@domain confidence|PC1}, {@domain family|PC1}, {@domain might|PC1}, {@domain protection|PC1}, or {@domain trickery|PC1}. If your spirit is a terrain, select your domain from the following: {@domain air|PC1}, {@domain cities|PC1}, {@domain darkness|PC1}, {@domain earth|PC1}, {@domain nature|PC1}, {@domain travel|PC1}, {@domain water|PC1}, or {@domain wood|RoE}. If your spirit has a trait that shares a name with a domain, you can add that domain to your list of available options. Your GM can choose to add domains to your list of available options, to represent your domain spirit's unique interests. The domain you select from among your available options must have a clear connection to your domain spirit. For example, if you bond with a fire elemental, you add the {@domain fire|PC1} domain to the list of options available to you, but if you bond with a deserted tropical island, you can't select the cities domain, even though it's among the options usually available to terrain spirits. Your GM is the final arbiter of which domains you can select from. You gain the initial domain spell for that domain. This domain spell is a Rivethun {@trait focus} spell.",
+				"You can choose to bond with a new domain spirit, ending your bond with your current domain spirit and bonding with a different one, to change your selected domain. This process takes 24 hours and follows all the same requirements for forming a bond with your initial domain spirit. During this time of communion, you do not have access to your domain spells granted by your domain spirit. When this bond is formed with your new domain spirit, select one domain related to your new spirit, following the above rules for selecting a domain."
+			],
+			"leadsTo": [
+				"Advanced Domain Spirit|LODM"
+			]
+		},
+		{
+			"name": "Ease the Burden",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"healing"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"You wash away a creature's pain with a touch. An adjacent creature regains 100 Hit Points and reduces their {@condition drained|PC1}, {@condition clumsy|PC1}, {@condition enfeebled|PC1}, {@condition frightened|PC1}, and {@condition stupefied|PC1} conditions by 1 (to a minimum of 0)."
+			]
+		},
+		{
+			"name": "Embolded with Glorious Purpose",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype",
+				"fortune",
+				"mental"
+			],
+			"prerequisites": "{@feat Consult the Spirits (Rivethun Emissary)|LODM}",
+			"entries": [
+				"Communing with powerful spirits of the world and other powers far greater than yourself fills your heart with purpose and inspires you to strive for greater accomplishments. Whenever you Consult the Spirits, you gain a +1 status bonus to Will saving throws until the next time you make your daily preparations. This bonus increases to +2 against {@trait emotion} and {@trait fear} effects. In addition, until the next time you make your daily preparations, you can do each of the following once.",
+				{
+					"type": "list",
+					"items": [
+						"Roll a Will save twice and use the better result.",
+						"Roll an attack roll twice and use the better result.",
+						"Roll a skill check twice and use the better result; this skill check must be made with the skill that the spirits blessed during Consult the Spirits."
+					]
+				}
+			]
+		},
+		{
+			"name": "Emissary Familiar",
+			"source": "LODM",
+			"remaster": true,
+			"page": 292,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"entries": [
+				"You forge a mystical bond with a spirit or create a spirit from a fragment of your own soul. You gain a familiar. If you already have a familiar, you gain the {@feat Enhanced Familiar (Druid)|PC1|Enhanced Familiar} feat.",
+				"Your familiar gains two additional familiar abilities each day, one of which must be used to select the following master ability.",
+				"{@b Synchronize Spirit} You can synchronize your spiritual energy with that of your familiar to temporarily become part spirit yourself. Once per round, you can {@action Sustain|PC1} to synchronize your spirit with that of your familiar. You remain synchronized with your spirit until the beginning of your next turn. While synchronized, whenever you {@action Strike|PC1} or {@action Cast a Spell} without a duration that deals damage, you deal spirit damage instead of your normal damage."
+			]
+		},
+		{
+			"name": "Empowered Onslaught",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"activity": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Tandem Onslaught|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "round"
+			},
+			"trigger": "You critically hit and {@action Sustain|PC1} a battle aura.",
+			"entries": [
+				"When your body and mind are perfectly in sync and pushed to the limit, it can produce even greater results. You channel your combat focus into the power of your battle auras. Choose one active battle aura you have; that battle aura's status bonus or penalty increases by 1, to a maximum of 4. This value remains for the rest of the aura's duration."
+			]
+		},
+		{
+			"name": "Enforce Oath",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 12,
+			"traits": [
+				"champion"
+			],
+			"prerequisites": "Any feat with the oath trait",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"requirements": "You can see a creature you've sworn an oath against.",
+			"entries": [
+				"You call on your oath to embolden you in combat. Select one creature you can see that you've sworn an oath against (per the terms of your oath feat). You gain a +1 status bonus to AC and saves against attacks and effects by the chosen creature. You also gain a +1 status bonus to attack rolls against the chosen creature. However, your dedication draws your focus away from all other enemies. You take a \u20131 status penalty to AC, attack rolls, and saves against all other creatures until you stop Enforcing your Oath.",
+				"Enforce Oath lasts indefinitely, but it ends if the enemy is reduced to 0 Hit Points, the enemy offers a legitimate surrender to you or your allies, you fall {@condition unconscious|PC1}, or the enemy goes {@condition unnoticed|PC1} by you for more than 1 minute. You can also {@action Dismiss|PC1} the effect as a free action."
+			]
+		},
+		{
+			"name": "Enter Divine Realm",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"You are granted access to your deity's realm and can travel there quickly. You can cast {@spell interplanar teleport|PC1} once per day as an innate {@trait divine} spell with a casting time of only 1 minute. You act as the planar key for the destination, and you can only travel to your deity's realm. You and the other targets of the spell always appear in the center of your deity's realm, and you (but not necessarily your allies) are immune to all the realm's harmful conditions (such as toxic air or extreme temperatures) while there. You can return to your previous location by spending 1 minute picturing your destination; you can bring up to 8 willing creatures back with you in this way, and they need not be the same targets of the previous casting of {@i interplanar teleport}."
+			]
+		},
+		{
+			"name": "Esoteric Spellcasting",
+			"source": "LODM",
+			"remaster": true,
+			"page": 288,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"entries": [
+				"Your study of a variety of esoteric texts and supernatural matters has broadened your mind and improved your spellcasting. Choose a 1st-rank {@trait occult} or {@trait divine} spell. You can cast this spell once per day as an innate spell. At 6th level, you gain a 2nd-rank spell of the same tradition you chose, and at 8th level, you gain a 3rd-rank spell, also of that tradition."
+			],
+			"special": [
+				"You can take this feat a second time, choosing spells from the other available tradition."
+			],
+			"leadsTo": [
+				"Greater Esoteric Spellcasting|LODM"
+			]
+		},
+		{
+			"name": "Exalted Greatness",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 14,
+			"traits": [
+				"champion"
+			],
+			"entries": [
+				"You improve your exalted reaction with the benefit listed for your cause.",
+				"{@b Desecration} While you have the benefit, you also gain a +2 status bonus to saving throws against effects created by enemies in your champion's aura.",
+				"{@b Grandeur} Any {@spell revealing light|PC1} created by your Flash of Grandeur lasts for 1 minute.",
+				"{@b Iniquity} The damage dealt to enemies other than the triggering creatures increases by an amount equal to the damage dice of {@action Destructive Vengeance|APG} (apply this after you halve the damage).",
+				"{@b Justice} The penalty is \u20132 instead of \u20135.",
+				"{@b Liberation} You and all affected allies can attempt to break free, not just the triggering ally.",
+				"{@b Obedience} The damage dealt to creatures other than the triggering creature who refuse to drop {@condition prone|PC1} increases to half the damage the triggering creature would take (roll the damage only once for all affected creatures).",
+				"{@b Redemption} The resistance isn't reduced."
+			]
+		},
+		{
+			"name": "Exigent Aura",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"The power of your deity and your own convictions leave an impression on creatures even when they normally would be unable to comprehend your words or the feelings spurred on by your god. Your battle auras can affect {@trait mindless} creatures, though they gain a +4 circumstance bonus on saving throws to resist the battle aura's effects."
+			]
+		},
+		{
+			"name": "Expanded Domain Initiate",
+			"source": "LODM",
+			"remaster": true,
+			"page": 9,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Soul Warden"
+				]
+			},
+			"traits": [
+				"cleric"
+			],
+			"entries": [
+				"You have long venerated one of your deity's lesser-known aspects. Select one domain from your deity's alternate domains. You gain access to that domain and an initial domain spell for that domain."
+			]
+		},
+		{
+			"name": "Expert Rivethun Spellcasting",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Basic Rivethun Spellcasting|LODM}, master in {@skill Religion|PC1}",
+			"entries": [
+				"You gain the expert spellcasting benefits."
+			],
+			"leadsTo": [
+				"Master Rivethun Spellcasting|LODM"
+			]
+		},
+		{
+			"name": "Eyes of God",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"You can see things as they truly are. You are constantly under the effect of 8th-rank {@spell see the unseen|PC1} and {@spell truesight|PC1} spells. Additionally, you gain a +4 status bonus to your {@action Sense Motive|PC1} checks and to your {@skill Perception|PC1} DC against {@action Lie|PC1|Lies}."
+			]
+		},
+		{
+			"name": "Fear of God",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 1,
+				"unit": "free"
+			},
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				],
+				"skill": [
+					"Intimidation"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"skill"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}, expert in {@skill Intimidation|PC1}",
+			"frequency": {
+				"number": 1,
+				"interval": 10,
+				"unit": "minute"
+			},
+			"trigger": "You successfully {@action Demoralize|PC1} an enemy.",
+			"entries": [
+				"You embed a divine fear into the triggering foe that lasts for 10 minutes. During that time, you ignore that creature's temporary immunity to your {@action Demoralize|PC1} attempts and whenever you successfully {@action Demoralize|PC1} the triggering enemy, you can instead increase their existing {@condition frightened|PC1} condition by 1 (or 2 on a critical success) to a maximum of {@condition frightened|PC1|frightened 4}."
+			],
+			"leadsTo": [
+				"Chastise|LODM"
+			]
+		},
+		{
+			"name": "Fiendish Form",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 18,
+			"traits": [
+				"uncommon",
+				"champion"
+			],
+			"prerequisites": "unholy",
+			"entries": [
+				"Your features reshape into those of a type of {@trait fiend} who serves your deity; for example, as a demon you might have putrid scales, twisted horns, and red eyes. You gain a fly Speed equal to your Speed. You gain {@ability darkvision} if you don't already have it, and you gain the {@trait fiend} trait and the trait appropriate to the type of servitor you've become (such as daemon, demon, or devil)."
+			]
+		},
+		{
+			"name": "Flash of Omnipotence",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"activity": {
+				"number": 1,
+				"unit": "free"
+			},
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"mythic"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"trigger": "Your turn begins.",
+			"entries": [
+				"For but a moment you hold the power of a god. You spend a Mythic Point. Until the end of your turn, any damage you deal ignores all the target's resistance and immunities or triggers the target's highest weakness if they have no resistance or immunities."
+			]
+		},
+		{
+			"name": "Flash of Omnipresence",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"mythic",
+				"teleportation"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"Empowered with divine energy, you can be at an ally's side in the blink of an eye. You teleport to an empty space adjacent to an ally within 100 feet. If you spend a Mythic Point as part of this action, you can teleport to anywhere within a mile, and when you arrive, any enemies adjacent to you must succeed at a Will saving throw against your class DC or spell DC or be {@condition stunned|PC1|stunned 1}."
+			],
+			"leadsTo": [
+				"Free from Bonds|LODM"
+			]
+		},
+		{
+			"name": "Flash of Omniscience",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"activity": {
+				"number": 1,
+				"unit": "free"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"mythic"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"trigger": "Your turn begins.",
+			"entries": [
+				"You briefly see the world as your deity does, recognizing the truth of those around you for a moment. You spend a Mythic Point to immediately learn the resistances, weaknesses, and immunities, including the amounts of the resistances and weaknesses and any unusual weaknesses or vulnerabilities of a single creature you can see."
+			]
+		},
+		{
+			"name": "Following Smite",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"sanctified"
+			],
+			"prerequisites": "{@feat Herald's Weapon|LODM}",
+			"requirements": "Your last action was a {@action Strike|PC1} made with a weapon or unarmed attack empowered by Herald's Weapon.",
+			"entries": [
+				"You call upon your deity's power and channel it through your weapon. The creature you hit in your previous action must attempt a Reflex saving throw against the higher of your class DC or your spell DC.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes {@trait spirit} damage equal to half your level."
+						],
+						"Failure": [
+							"The target takes spirit damage equal to your level and is knocked {@condition prone|PC1}."
+						],
+						"Critical Failure": [
+							"The target takes spirit damage equal to twice your level, is knocked {@condition prone|PC1}, and becomes {@condition clumsy|PC1|clumsy 1} until the beginning of your next turn."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Free from Bonds",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Flash of Omnipresence|LODM}",
+			"entries": [
+				"As a mortal herald, you cannot easily be captured, nor can your allies. If you are {@condition grabbed|PC1} or {@condition restrained|PC1} when you use Flash of Omnipresence, the creature or effect that is imparting that condition on you takes {@trait spirit} damage equal to your level. If you teleport adjacent to a {@condition grabbed|PC1} or {@condition restrained|PC1} ally using Flash of Omnipresence, attempt a {@skill Religion|PC1} check against the hard DC for the level of the creature or effect that is imparting that condition. On a success, your ally no longer has that condition."
+			]
+		},
+		{
+			"name": "Glory on High",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"mental",
+				"visual"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}, fly Speed of at least 20 feet",
+			"entries": [
+				"You take to the skies to unveil the full magnificence of your deity's power. {@action Fly|PC1} straight upward up to your fly Speed and {@action Interact|PC1} to draw a weapon or to gesture with your hand or a worn holy symbol. Each enemy within a 60-foot emanation must attempt a Will save against the higher of your class DC or spell DC. Regardless of the result, the target becomes immune to Glory on High for 1 hour.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature is {@condition dazzled|PC1} for 1 minute."
+						],
+						"Failure": [
+							"The creature is {@condition blinded|PC1} for 1 round, {@condition dazzled|PC1} for 1 minute, and takes {@damage 10d6} {@trait mental} damage."
+						],
+						"Critical Failure": [
+							"The creature is {@condition blinded|PC1} for 1 minute, {@condition dazzled|PC1} for 1 hour, and takes {@damage 20d6} mental damage."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Greater Armament",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Harbinger's Armament|LODM}",
+			"entries": [
+				"Your weapons have greater power available to them. Add {@item brilliant|SoM}, {@item corrosive}, {@item flaming}, {@item frost}, {@item holy}, {@item shock}, {@item thundering}, and {@item unholy} to the list of property runes you can add to your weapon during your daily preparations."
+			]
+		},
+		{
+			"name": "Greater Esoteric Spellcasting",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Esoteric Spellcasting|LODM}",
+			"entries": [
+				"Your understanding of magic has evolved, and so has your spellcasting. You become an expert in the spell attack modifier and spell DC statistics. Also, choose a tradition from which you can cast innate spells due to the {@feat Esoteric Spellcasting|LODM} feat. You also gain a 4th-rank spell of that tradition as an innate spell you can cast once a day. At 12th level, you gain a 5th-rank spell, and at 14th level, you gain a 6th-rank spell, both of the same tradition."
+			],
+			"special": [
+				"You can take this feat a second time, choosing a different eligible tradition."
+			]
+		},
+		{
+			"name": "Guiding Words",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"auditory",
+				"concentrate",
+				"divine",
+				"fortune",
+				"linguistic"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}, master in {@skill Diplomacy|PC1}",
+			"frequency": {
+				"number": 1,
+				"interval": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"Your words speak divine truth, guiding blades and arrows to their mark. Choose an ally within 30 feet and attempt a {@skill Diplomacy|PC1} check. The DC is equal to the hard difficulty DC of the level of your ally. On a success, the first time the targeted ally makes an attack roll before the end of their next turn, they roll the attack twice and use the better result. Regardless of the result, the target becomes immune to Guiding Words for 10 minutes."
+			]
+		},
+		{
+			"name": "Harbinger's Armament",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"Your deity grants you extra power that you have learned to channel into your weapons. Select one weapon or {@item Handwraps of Mighty Blows (generic)||handwraps of mighty blows} when you make your daily preparations. While in your hands it gains the effect of one property rune. Choose either {@item fearsome|APG}, {@item ghost touch}, {@item returning}, {@item shifting}, or vitalizing. This rune does not count toward your maximum rune count, and this choice lasts 24 hours or until you make your next daily preparations, whichever comes first."
+			],
+			"leadsTo": [
+				"Greater Armament|LODM"
+			]
+		},
+		{
+			"name": "Harbinger's Protection",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"You often work on missions alone, making sure to cover up your weaknesses more effectively than other members of your faith. You are trained in heavy armor. When you gain expert or greater proficiency in any type of armor, you also gain that proficiency in heavy armor."
+			]
+		},
+		{
+			"name": "Healing Sanctuary",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine"
+			],
+			"prerequisites": "{@feat Shield the Faithful|LODM}",
+			"entries": [
+				"When you call upon your deity's power, you also radiate a sense of safety that fortifies your allies. An ally who begins their turn in your Shield the Faithful aura gains 10 temporary Hit Points that last for 1 round."
+			]
+		},
+		{
+			"name": "Herald's Strike",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"sanctified",
+				"spirit"
+			],
+			"prerequisites": "{@feat Herald's Weapon|LODM}",
+			"entries": [
+				"The power of your blows can send your victim hurling through your deity's realm for a fragment of a second. You activate Herald's Weapon, ignoring the frequency, and make a {@action Strike|PC1} with your transformed weapon or unarmed attack against a creature. If you hit and deal damage, the target must attempt a Will save against the higher of your class DC or spell DC. If your {@action Strike|PC1} was a critical hit, the creature uses the outcome for one degree of success worse than the result of their saving throw. Regardless of the result, the target becomes immune to Herald's Strike for 10 minutes.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes {@damage 3d10} {@trait spirit} damage and becomes {@condition dazzled|PC1} for 1 round."
+						],
+						"Failure": [
+							"The target takes {@damage 6d10} spirit damage and becomes {@condition dazzled|PC1} for 1 round and {@condition drained|PC1|drained 1}."
+						],
+						"Critical Failure": [
+							"The target takes {@damage 12d10} spirit damage and becomes {@condition blinded|PC1} for 1 round and {@condition drained|PC1|drained 2}."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Herald's Weapon",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"Your weapon becomes a wrathful instrument of your deity's power. Choose a weapon you are currently wielding or an unarmed attack, which is wreathed in pure spiritual energy for 1 minute. For the duration, the chosen weapon and unarmed attack deals {@trait spirit} damage instead of its regular damage. In addition, the chosen weapon or unarmed attack gains the {@trait sanctified} trait and deals an additional {@damage 2d4} spirit damage."
+			],
+			"leadsTo": [
+				"Following Smite|LODM",
+				"Herald's Strike|LODM"
+			]
+		},
+		{
+			"name": "Heraldic Proclamation",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"divine",
+				"healing",
+				"sanctified",
+				"spellshape",
+				"spirit",
+				"vitality"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You proclaim your spell with the might of your god behind you. If the next action you use is to Cast a non-cantrip Spell, then all allies within 30 feet gain Hit Points equal to double the rank of the spell, and all enemies within 30 feet take {@trait spirit} damage equal to double the rank of the spell (basic Will save against your spell DC)."
+			]
+		},
+		{
+			"name": "Invisible Hand",
+			"source": "LODM",
+			"remaster": true,
+			"page": 281,
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"mythic"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}, master in {@skill Stealth|PC1}",
+			"entries": [
+				"Sometimes your deity requires you to act in the shadows, accomplishing things without drawing attention to yourself\u2014or them. Once per day, when you roll {@skill Stealth|PC1} for initiative at the start of a combat, you can choose to be {@condition invisible|PC1} for 1 minute. If you spend a Mythic Point while beginning the {@action Avoid Notice|PC1} exploration activity, you are {@condition invisible|PC1} for as long as you continue to {@action Avoid Notice|PC1}."
+			]
+		},
+		{
+			"name": "Invoke Defense",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype",
+				"morph"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"requirements": "You're under the effects of Enter Spirit Trance.",
+			"entries": [
+				"You manifest a defensive quality of spirits all around, such as the thick hide of an animal spirit or the sturdy bark of a nature spirit. Choose bludgeoning, piercing, or slashing. You gain resistance equal to half your level to that damage type for the duration of your spirit trance. If you use Invoke Defense again, you can choose a different type of damage, but you lose the previous resistance."
+			]
+		},
+		{
+			"name": "Invoke Movement",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype",
+				"morph"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"requirements": "You're under the effects of Enter Spirit Trance.",
+			"entries": [
+				"You manifest a form of locomotion of the spirits all around, such as the wings of an animal spirit or the watery flow of a nature spirit. Choose a movement type: {@action burrow|PC1}, {@action climb|PC1}, {@action fly|PC1}, or {@action swim|PC1}. You gain a Speed in the chosen movement type equal to your base Speed (or half your Speed if you selected burrow) for the duration of your spirit trance. If you use Invoke Movement again, you can choose a different movement type, but you lose the previous form of movement."
+			]
+		},
+		{
+			"name": "Invoke Offense",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype",
+				"morph",
+				"spirit"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"requirements": "You're under the effects of Enter Spirit Trance.",
+			"entries": [
+				"You manifest a physical attack of the spirits all around you, such as the claw of an animal spirit or the whipping vine of a nature spirit. You gain an {@trait unarmed} attack that deals {@damage 1d8} {@trait spirit} damage for the duration of your spirit trance. This unarmed attack is in the brawling weapon group and has the {@trait agile}, {@trait finesse}, and {@trait magical} traits. At 5th level, this unarmed attack gains the benefits of a {@item striking} rune. At 12th level, this unarmed attack gains the benefits of a {@i greater striking} rune. At 20th level, this unarmed attack gains the benefits of a {@i major striking} rune."
+			]
+		},
+		{
+			"name": "Kaleidoscopic Entreaty",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"spellshape",
+				"visual"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"entries": [
+				"If your next action is to cast {@spell entreat spirit|LODM}, you can cause that spirit to unleash a brilliant display of color, light, and sound in a 10-foot emanation centered on you. Each creature in the area must attempt a Fortitude save against your class DC or spell DC with the following results.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature is {@condition dazzled|PC1} for 1 round."
+						],
+						"Failure": [
+							"The creature is {@condition dazzled|PC1} for 1 minute."
+						],
+						"Critical Failure": [
+							"The creature is {@condition blinded|PC1} for 1 round and {@condition dazzled|PC1} for 1 minute."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Leverage Anguish",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype",
+				"healing"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"trigger": "You fail or critically fail a saving throw against a curse, death, {@trait emotion}, or {@trait fear} effect.",
+			"entries": [
+				"You leverage your emotional turmoil to mend your physical form. You regain {@damage 2d8} Hit Points. If you're a master in {@skill Athletics|PC1}, you regain {@damage 4d8} Hit Points instead. If you're legendary in {@skill Athletics|PC1}, you regain {@damage 6d8} Hit Points instead."
+			]
+		},
+		{
+			"name": "Live the Creed",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"interval": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You've become an unparalleled figure among your faith, able to align your divine abilities with unparalleled swiftness. You cast a battle aura using one of your divine font slots."
+			]
+		},
+		{
+			"name": "Living God",
+			"source": "LODM",
+			"remaster": true,
+			"page": 291,
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Razmiran Priest"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Razmiran Priest Dedication|LODM}, legendary in {@skill Crafting|PC1}",
+			"entries": [
+				"You have reached heights of power equaling Razmir's himself. You can {@action Craft|PC1} your {@item Razmiri mask|LODM} out of porcelain laced with precious metals, or upgrade your existing mask to a porcelain one in the same time it takes to {@action Craft|PC1} one made of iron. A porcelain Razmiri mask grants a +4 item bonus to {@skill Deception|PC1} checks to {@action Lie|PC1} or {@action Feint|PC1}, is an 18th-level item, and is an {@trait apex} item that increases your Charisma modifier by 1 or increases it to +4, whichever would give you a higher score. It also gives you the following activation in addition to those granted by the standard, silver, and gold masks.",
+				{
+					"type": "ability",
+					"name": "Power of the Living God",
+					"activity": {
+						"number": 3,
+						"unit": "action"
+					},
+					"traits": [
+						"concentrate",
+						"manipulate",
+						"occult"
+					],
+					"frequency": {
+						"number": 1,
+						"unit": "day"
+					},
+					"entries": [
+						"You demand power from the world, using your mask as a locus to force reality to bend to your will. You cast {@spell manifestation|PC1} as a 10th-rank {@trait occult} spell, but no matter what spell you emulate with it, that spell has the {@trait incapacitation} trait."
+					]
+				}
+			]
+		},
+		{
+			"name": "Manifold Conduit",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"entries": [
+				"You can manifest multiple spirits at once in a cyclone around you. You gain the {@spell entreat the many|LODM} {@trait focus} spell."
+			]
+		},
+		{
+			"name": "Marked for Rebuke",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"spellshape"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"You declare that an enemy is fit for further punishment in the sight of your deity. If the next action you perform is to {@action Cast a Spell} that deals damage, one creature of your choice that takes damage from the spell is marked for rebuke until the end of your next turn. A creature marked this way gains weakness 10 to all damage and becomes immune to Marked for Rebuke for 24 hours."
+			]
+		},
+		{
+			"name": "Mask of the 12th Step",
+			"source": "LODM",
+			"remaster": true,
+			"page": 291,
+			"level": 10,
+			"featType": {
+				"archetype": [
+					"Razmiran Priest"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Razmiran Priest Dedication|LODM}, expert in {@skill Crafting|PC1}",
+			"entries": [
+				"You have reached the 12th Step and been instructed in greater secrets of Razmir's doctrine. You can {@action Craft|PC1} your {@item Razmiri mask|LODM} out of {@item Silver (generic)||silver} or upgrade your existing mask to a silver one in the same time it takes to {@action Craft|PC1} one made of iron. A silver Razmiri mask grants a +2 item bonus to {@skill Deception|PC1} checks to {@action Lie|PC1} or {@action Feint|PC1}, is a 10th-level item, and gains the following activation in addition to that possessed by the standard mask.",
+				{
+					"type": "ability",
+					"name": "Call Upon Razmir's Mercy",
+					"activity": {
+						"number": 2,
+						"unit": "action"
+					},
+					"traits": [
+						"concentrate",
+						"manipulate",
+						"occult"
+					],
+					"frequency": {
+						"number": 3,
+						"unit": "day"
+					},
+					"entries": [
+						"Exhorting Razmir to purge impurities from your target, you lay hands on a creature within reach and cast {@spell cleanse affliction|PC1} as an {@trait occult} spell with a spell rank equal to half your level. Unlike a normal {@i cleanse affliction} spell, this doesn't reduce the stage of the affliction; instead, if the counteract check is successful, the affliction's stage is temporarily reduced by 1 and its effects are suppressed for 24 hours, after which the affliction resumes in full force. If the target would have been required to attempt additional saves against the affliction during the 24 hours it was suppressed, they must attempt all of those saving throws as soon as the 24-hour duration ends. This could mean that the target saves successfully and it is as if the affliction were truly healed, or it could mean that the affliction returns and advances multiple stages all at once."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mask of the 15th Step",
+			"source": "LODM",
+			"remaster": true,
+			"page": 291,
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Razmiran Priest"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Razmiran Priest Dedication|LODM}, master in {@skill Crafting|PC1}",
+			"entries": [
+				"You have ascended to the 15th Step and stand among the greatest of Razmir's priests. You can {@action Craft|PC1} your {@item Razmiri mask|LODM} out of gold or upgrade your existing mask to a gold one in the same time it takes to {@action Craft|PC1} one made of iron. A gold Razmiri mask grants a +3 item bonus to {@skill Deception|PC1} checks to {@action Lie|PC1} or {@action Feint|PC1}, is a 14th-level item, and gains the following activation in addition to those possessed by the standard and silver masks.",
+				{
+					"type": "ability",
+					"name": "Call Upon Razmir's Wrath",
+					"activity": {
+						"number": 2,
+						"unit": "action"
+					},
+					"traits": [
+						"concentrate",
+						"manipulate",
+						"occult"
+					],
+					"frequency": {
+						"number": 1,
+						"unit": "day"
+					},
+					"entries": [
+						"You cry out to Razmir to reveal his fiery wrath, as he did upon the unbelievers at Melcat. You cast {@spell sunburst|PC1} as an 8th-rank {@trait occult} spell, but for undead targets the spell has the {@trait incapacitation} trait."
+					]
+				}
+			]
+		},
+		{
+			"name": "Master Rivethun Spellcasting",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Expert Rivethun Spellcasting|LODM}, legendary in {@skill Religion|PC1}",
+			"entries": [
+				"You gain the master spellcasting benefits."
+			]
+		},
+		{
+			"name": "Moment of Apotheosis",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"For a small moment, you can assume the form of your god. You can cast {@spell avatar|PC1} once per day as an innate {@trait divine} spell."
+			]
+		},
+		{
+			"name": "Mortal Ascension",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"Your power uplifts you, breaking the bonds between you and the ground. You gain a fly Speed equal to your Speed."
+			]
+		},
+		{
+			"name": "Mortal Herald Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 279,
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"rare",
+				"archetype",
+				"dedication"
+			],
+			"prerequisites": "Worshiper of a specific deity, master in {@skill Religion|PC1} or your deity's divine skill",
+			"entries": [
+				"You become a mortal herald of your deity, gaining power in return for your service. Others intuitively sense your connection with your deity, which subtly influences the way they act around you. You become bound by your deity's anathema. Depending on your deity, their sanctification can make you {@trait holy|PC1} or {@trait unholy|PC1}. This gives you the {@trait holy} or {@trait unholy} trait, which commits you to one side of a struggle over the souls of the planes and can be referenced in other abilities. If you \"can be\" holy or unholy according to your deity, you make that choice, and if you \"must be\" holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an {@ritual atone|PC1} ritual.",
+				"In addition, once per day, you can cast {@spell heal|PC1} as a 6th-rank innate {@trait divine} spell. You can only target yourself with the spell, but you gain the benefits of the 2-action version when you spend 1 action to cast it. In addition, if you would be reduced to 0 Hit Points but not immediately killed, you can cast the spell as a free action before you become {@condition unconscious|PC1}. This spell is automatically heightened to a rank equal to half your level."
+			],
+			"special": [
+				"If you have void healing, you instead cast {@spell harm|PC1}."
+			],
+			"leadsTo": [
+				"Declare Anathema|LODM",
+				"Deific Font|LODM",
+				"Dive of the Divine|LODM",
+				"Divine Presence|LODM",
+				"Domain Embodiment|LODM",
+				"Ease the Burden|LODM",
+				"Enter Divine Realm|LODM",
+				"Eyes of God|LODM",
+				"Fear of God|LODM",
+				"Flash of Omnipotence|LODM",
+				"Flash of Omnipresence|LODM",
+				"Flash of Omniscience|LODM",
+				"Glory on High|LODM",
+				"Guiding Words|LODM",
+				"Herald's Weapon|LODM",
+				"Heraldic Proclamation|LODM",
+				"Invisible Hand|LODM",
+				"Marked for Rebuke|LODM",
+				"Moment of Apotheosis|LODM",
+				"Mortal Ascension|LODM",
+				"Shield the Faithful|LODM",
+				"Spark of Immortality|LODM",
+				"Stand for the Fallen|LODM"
+			]
+		},
+		{
+			"name": "Oath of the Avenger",
+			"source": "LODM",
+			"remaster": true,
+			"page": 276,
+			"level": 2,
+			"traits": [
+				"champion",
+				"oath"
+			],
+			"entries": [
+				"You've sworn an oath to punish wicked acts you witness. You gain the edict \"hunt down those who have harmed innocents or committed heinous atrocities.\" When you see a creature harm an ally, an innocent, or a noncombatant, you can invoke your oath against that creature. Like speaking, this doesn't require an action. Most champions choose to invoke these oaths out loud if they're able. The invocation lasts indefinitely, though you can choose to end if you are satisfied that the target has reformed, atoned, or been forgiven.",
+				"You can use {@spell lay on hands|PC2} to damage a creature you have invoked your oath against as if it were {@trait undead}; in this case, lay on hands deals {@trait spirit} damage instead of {@trait vitality|PC1} damage, gains the {@trait spirit} trait, and loses the {@trait vitality} trait. This doesn't prevent you from healing such a creature with {@i lay on hands} if you so choose."
+			]
+		},
+		{
+			"name": "Oath of the Defender",
+			"source": "LODM",
+			"remaster": true,
+			"page": 276,
+			"level": 2,
+			"traits": [
+				"champion",
+				"oath"
+			],
+			"entries": [
+				"During your daily preparations, you can swear an oath to defend against a certain kind of enemy during your deeds that day. Choose {@trait aberration||aberrations}, {@trait celestial||celestials}, {@trait dragon||dragons}, {@trait fiend||fiends}, or {@trait undead}. You can't choose celestials if you're {@trait holy|PC1}, nor can you choose fiends if you're {@trait unholy|PC1}. You gain an edict to defend against creatures of that kind.",
+				"Allies in your champion's aura, not including you, get resistance 2 to damage dealt by creatures with the chosen trait. If such a creature deals more than one damage type at once, apply this resistance only to the highest amount of damage. The resistance increases to 3 at 7th level, 4 at 12th level, and 5 at 17th level. If a creature with the chosen trait triggers your champion's reaction and your champion's reaction grants resistance against the triggering damage, the resistance increases by 5."
+			]
+		},
+		{
+			"name": "Oath of the Slayer",
+			"source": "LODM",
+			"remaster": true,
+			"page": 276,
+			"level": 2,
+			"traits": [
+				"champion",
+				"oath"
+			],
+			"entries": [
+				"During your daily preparations, you can swear an oath to defeat, topple, or destroy a certain kind of enemy during your deeds that day. Choose {@trait aberration||aberrations}, {@trait celestial||celestials}, {@trait dragon||dragons}, {@trait fiend||fiends}, or {@trait undead}. You can't choose celestials if you're {@trait holy|PC1}, nor can you choose fiends if you're {@trait unholy|PC1}. You gain an edict to banish or slay creatures of that kind.",
+				"Your {@action Strike|PC1|Strikes} and devotion spells that deal damage do an additional 1 {@trait spirit} damage against a creature with the chosen trait. This damage increases to 2 at 7th level and 3 at 14th level. If a creature with the chosen trait triggers your champion's reaction, this additional damage doubles until the end of your next turn."
+			]
+		},
+		{
+			"name": "One with the Spirits",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Invoker Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"requirements": "You're under the effects of Enter Spirit Trance.",
+			"entries": [
+				"The spirits you've invoked throughout your life have left behind echoes and spiritual fragments, which you can manifest across your own flesh, temporarily transforming you into something more akin to spirit than mortal. For 1 minute, you gain {@ability fast healing} 5 and you become {@condition concealed|PC1}. You can't use this concealment to {@action Hide|PC1}. Your {@action Strike|PC1|Strikes} gain the benefits of a {@item ghost touch} property rune. Whenever you deal damage with a {@action Strike|PC1}, you can choose to have that {@action Strike|PC1} deal {@trait spirit} damage, rather than its usual damage type.",
+				"If you would be knocked {@condition unconscious|PC1} or your {@condition dying|PC1} value would increase while One with the Spirits is active, the spirits revive you at the beginning of your next turn, restoring you to 30 Hit Points. One with the Spirits then immediately ends."
+			]
+		},
+		{
+			"name": "Open the Blazing Eye",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"activity": {
+				"number": 2,
+				"unit": "action"
+			},
+			"level": 10,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"Thanks to your diligence in the study of divine and occult mysteries, you can focus to temporarily attain a perception beyond the ordinary. A lightless flame appears in the center of your forehead. For 1 minute, you gain the benefits of a {@spell see the unseen|PC1} spell. In addition, when you attempt a {@action Strike|PC1} during this time against a creature about which you could {@action Recall Knowledge|PC1} using {@skill Occultism|PC1} or {@skill Religion|PC1}, the attack ignores circumstance penalties to the attack roll and any flat check required due to the target being {@condition concealed|PC1} or {@condition hidden|PC1}."
+			]
+		},
+		{
+			"name": "Palatine Detective Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 288,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"uncommon",
+				"archetype",
+				"class",
+				"dedication"
+			],
+			"prerequisites": "investigator",
+			"entries": [
+				"You have delved into the study of the occult and divine, becoming exceptionally skilled at identifying when such forces are at work. Using this esoteric knowledge and your own ingenuity, you have crafted a small charm that soothes your mind and protects you against harm. This charm usually takes the form of a silver chain, a golden scarab, or a withered hand. While you wear this charm, you gain a +1 status bonus to saving throws against {@trait mental} effects. In addition, you gain the Mystic Aegis reaction.",
+				{
+					"type": "ability",
+					"name": "Mystic Aegis",
+					"activity": {
+						"number": 1,
+						"unit": "reaction"
+					},
+					"traits": [
+						"concentrate",
+						"magical"
+					],
+					"trigger": "A creature you have successfully {@action Recall Knowledge|PC1|Recalled Knowledge} about would damage you",
+					"requirements": "You have a free hand",
+					"entries": [
+						"You brandish your charm, channeling and shaping the forces within it to protect you against harm. You gain resistance to all damage equal to 2 + half your level rounded up against the triggering effect."
+					]
+				}
+			],
+			"leadsTo": [
+				"Challenge Insight|LODM",
+				"Cursebreaker|LODM",
+				"Esoteric Spellcasting|LODM",
+				"Open the Blazing Eye|LODM",
+				"Palatine Enchantment|LODM",
+				"Palatine Strike|LODM",
+				"Text Decoder|LODM"
+			]
+		},
+		{
+			"name": "Palatine Enchantment",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"entries": [
+				"You have found yourself facing supernatural beings often and have learned how to combat them. Whenever you {@action Devise a Stratagem|APG} against a creature about which you could {@action Recall Knowledge|PC1} using {@skill Occultism|PC1} or {@skill Religion|PC1}, you can make the subsequent {@action Strike|PC1} against that creature as if the weapon has either a {@item ghost touch} or vitalizing property rune."
+			]
+		},
+		{
+			"name": "Palatine Strike",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"entries": [
+				"Your strikes are particularly deadly against supernatural creatures. Whenever you deal precision damage with {@class Investigator|APG|strategic strike} to a creature about which you have successfully used {@skill Occultism|PC1} or {@skill Religion|PC1} to {@action Recall Knowledge|PC1}, you deal an additional {@damage 2d6} precision damage with your strategic strike."
+			]
+		},
+		{
+			"name": "Pale Horse",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 12,
+			"traits": [
+				"uncommon",
+				"champion"
+			],
+			"prerequisites": "Faithful Steed, unholy",
+			"entries": [
+				"Your mount becomes a grotesque creature of foreboding when you ride it. Its appearance transforms as flames erupt from its skin, a whorl of void energy surrounds it, or poison leaks from its flesh. When you {@action Mount|PC1} your faithful steed, you can choose {@trait fire}, {@trait poison}, or {@trait void|PC1}. As long as you ride it, your steed gains resistance 10 to the chosen damage type, and any creature that touches your steed takes {@damage 1d6} damage of the chosen type; this includes hitting the steed with an unarmed attack or with a melee weapon {@action Strike|PC1} while adjacent to the steed. This damage increases to {@damage 2d6} at 16th level and {@damage 3d6} at 20th level."
+			]
+		},
+		{
+			"name": "Perfect Truths",
+			"source": "LODM",
+			"remaster": true,
+			"page": 290,
+			"level": 6,
+			"featType": {
+				"archetype": [
+					"Razmiran Priest"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Razmiran Priest Dedication|LODM}",
+			"entries": [
+				"Your knowledge of Razmir's faith and doctrines has grown. You excel in debating priests of rival faiths, wielding truths as subtly and deftly as any charlatan might wield a lie. When you use {@skill Deception|PC1} to {@action Lie|PC1}, you can carefully structure your deceits so that each individual statement you make is the truth, from a certain perspective. As long as you are wearing your {@item Razmiri mask|LODM}, you don't take a penalty to {@skill Deception|PC1} checks while subject to the {@spell ring of truth|PC1} spell or similar effects. Whenever you are subject to {@i ring of truth} or a similar effect, you can attempt a {@skill Deception|PC1} check when you first begin speaking to {@quickref counteract||3|counteracting} the spell's effects, with a counteract rank equal to half your level (rounded up); succeeding at this check doesn't end the spell or effect, but it does cause it to indicate that you are speaking the truth, even when you are actually lying, as you weave a web of words so delicate that even you can't be certain where the truth ends and deception begins."
+			]
+		},
+		{
+			"name": "Razmiran Priest Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 290,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Razmiran Priest"
+				]
+			},
+			"traits": [
+				"uncommon",
+				"archetype",
+				"dedication"
+			],
+			"prerequisites": "trained in {@skill Crafting|PC1}, trained in {@skill Deception|PC1}",
+			"entries": [
+				"You have earned entry to the priesthood of Razmir, either at the Exalted Lodge or another temple where Razmir's holy masks are forged. You gain a {@item Razmiri mask|LODM} and can {@action Craft|PC1} a replacement in 4 hours if yours is ever damaged or lost. There is no value in selling your Razmiri mask, and only you gain its benefits. The abilities of your Razmiri mask use the higher of your class DC or spell DC.",
+				"You can take the {@feat Cleric Dedication|PC1} feat without needing to meet its prerequisites and before you take two other feats from the Razmiran priest archetype, but you must choose Razmir as your deity. All spells granted by the cleric archetype when gained in this way are {@trait occult} spells instead of {@trait divine} spells, and cleric feats that normally have the {@trait divine} trait instead have the {@trait occult} trait. Your key spellcasting attribute for these spells is Charisma, rather than Wisdom."
+			],
+			"leadsTo": [
+				"Living God|LODM",
+				"Mask of the 12th Step|LODM",
+				"Mask of the 15th Step|LODM",
+				"Perfect Truths|LODM"
+			]
+		},
+		{
+			"name": "Retributive Focus",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"activity": {
+				"number": 1,
+				"unit": "free"
+			},
+			"level": 18,
+			"traits": [
+				"champion"
+			],
+			"prerequisites": "{@feat Desperate Prayer|APG}",
+			"frequency": {
+				"number": 1,
+				"unit": "day"
+			},
+			"requirements": "Your focus pool is currently empty.",
+			"entries": [
+				"Your enemy's offenses fuel your righteous power. When an enemy triggers your champion's reaction, you regain 1 Focus Point."
+			]
+		},
+		{
+			"name": "Rivethun Adept",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"level": 16,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Devotion|LODM}",
+			"entries": [
+				"Your ability to wield spirit magic has increased. You can cast {@spell speak with stones|PC1} and {@spell spiritual guardian|PC1} as a 5th-rank divine innate spells. You can cast each of these spells once per day. If you're legendary in {@skill Religion|PC1}, {@i spiritual guardian} is heightened to 7th rank."
+			]
+		},
+		{
+			"name": "Rivethun Devotion",
+			"source": "LODM",
+			"remaster": true,
+			"page": 293,
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Emissary Dedication|LODM}",
+			"access": "Followers of Rivethun have access to this feat.",
+			"entries": [
+				"Through study, dedication, and introspection, you've learned to wield magic that affects the spirit. You gain {@spell see the unseen|PC1} and {@spell spirit link|PC1} as 2nd-rank divine innate spells. You can cast each of these spells once per day. If you're a master in {@skill Religion|PC1}, {@i spirit link} is heightened to 3rd rank. If you're legendary in {@skill Religion|PC1}, {@i spirit link} is heightened to 4th rank."
+			],
+			"leadsTo": [
+				"Rivethun Adept|LODM"
+			]
+		},
+		{
+			"name": "Rivethun Emissary Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 292,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Rivethun Emissary"
+				]
+			},
+			"traits": [
+				"uncommon",
+				"archetype",
+				"dedication"
+			],
+			"prerequisites": "trained in {@skill Diplomacy|PC1}, trained in {@skill Religion|PC1}",
+			"access": "Followers of Rivethun have access to this feat.",
+			"entries": [
+				"You're a practicing Rivethun emissary, skilled at interacting and bonding with the spirits of living creatures. You become an expert in {@skill Diplomacy|PC1} and {@skill Religion|PC1}. You also gain the Bond with Spirit activity and the {@spell entreat spirit|LODM} {@trait focus} spell. If you don't already have one, you gain a focus pool, which you can regain using the {@action Refocus|PC1} activity to nurture your personal well of spiritual power. Your Rivethun {@trait focus} spells are {@trait divine} spells; when you gain this feat, you become trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun {@trait focus} spells is Wisdom.",
+				{
+					"type": "ability",
+					"name": "Bond with Spirit",
+					"traits": [
+						"concentrate",
+						"exploration"
+					],
+					"entries": [
+						"You can forge a spiritual bond with a creature that is at least {@condition friendly|PC1} toward you or with a terrain that you're currently in. Forming this bond takes 10 minutes, during which time you must remain adjacent to the creature or within that terrain. If the creature is intelligent, this also requires that creature's consent, and that {@trait intelligent} creature can choose to sever this bond with you at any time as a free action, which has the {@trait concentrate} trait. This bond lasts as long as you are within a mile of the creature or terrain, until you use Bond with Spirit again, or until you make your daily preparations. You must be Bonded with a Spirit to cast the entreat spirit {@trait focus} spell."
+					]
+				}
+			],
+			"leadsTo": [
+				"Consult the Spirits (Rivethun Emissary)|LODM",
+				"Domain Spirit|LODM",
+				"Emissary Familiar|LODM",
+				"Kaleidoscopic Entreaty|LODM",
+				"Manifold Conduit|LODM",
+				"Rivethun Devotion|LODM"
+			]
+		},
+		{
+			"name": "Rivethun Invoker Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 294,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Rivethun Invoker"
+				]
+			},
+			"traits": [
+				"uncommon",
+				"archetype",
+				"dedication"
+			],
+			"prerequisites": "trained in {@skill Athletics|PC1}, trained in {@skill Religion|PC1}",
+			"access": "Followers of Rivethun have access to this feat.",
+			"entries": [
+				"You're a practicing Rivethun invoker, able to enter a trance that connects you physically and mentally to surrounding spirits. You become an expert in {@skill Athletics|PC1} and {@skill Religion|PC1}. You also gain the {@feat Diehard|PC1} general feat and the Enter Spirit Trance ability.",
+				{
+					"type": "ability",
+					"name": "Enter Spirit Trance",
+					"activity": {
+						"number": 1,
+						"unit": "action"
+					},
+					"traits": [
+						"concentrate",
+						"divine",
+						"mental"
+					],
+					"entries": [
+						"You enter a self-imposed trance that helps you push the physical limits of your body. You gain a number of temporary Hit Points equal to your level plus your Constitution modifier. The trance lasts for 1 minute, until you fall {@condition unconscious|PC1}, or until you {@action Dismiss|PC1} it, whichever comes first. While in this trance, you gain a +1 status bonus to Fortitude and Will saving throws and your melee {@action Strike|PC1|Strikes} deal 1 additional {@trait spirit} damage. Other abilities may require you to be in a spirit trance. When the trace ends, you lose any remaining temporary Hit Points from Enter Spirit Trance, and you can't Enter a Spirit Trance for 1 minute."
+					]
+				}
+			],
+			"leadsTo": [
+				"Defy Sorrow|LODM",
+				"Invoke Defense|LODM",
+				"Invoke Movement|LODM",
+				"Invoke Offense|LODM",
+				"Leverage Anguish|LODM",
+				"One with the Spirits|LODM"
+			]
+		},
+		{
+			"name": "Rivethun Involutionist Dedication",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 2,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"uncommon",
+				"archetype",
+				"dedication"
+			],
+			"prerequisites": "trained in {@skill Nature|PC1}, trained in {@skill Religion|PC1}",
+			"access": "Followers of Rivethun have access to this feat.",
+			"entries": [
+				"You're a practicing Rivethun involutionist, with a deep well of inner power. You become an expert in {@skill Nature|PC1} and {@skill Religion|PC1}. You cast spells and gain the {@action Cast a Spell} activity. You gain a spell repertoire with two common cantrips from the {@trait divine} spell list or any other divine cantrips you've learned or discovered. You're trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for Rivethun involutionist archetype spells is Wisdom."
+			],
+			"leadsTo": [
+				"Basic Rivethun Spellcasting|LODM",
+				"Spirit Companion|LODM"
+			]
+		},
+		{
+			"name": "Sense Holiness",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 8,
+			"traits": [
+				"uncommon",
+				"champion"
+			],
+			"prerequisites": "unholy",
+			"entries": [
+				"The presence of goodness sickens you with its saccharine self-righteousness. You can sense the presence of creatures with the {@trait holy|PC1} trait within 120 feet. This functions as a vague sense, similar to humans' sense of smell. A {@trait holy} creature using a disguise or otherwise trying to hide its presence attempts a {@skill Deception|PC1} check against your {@skill Perception|PC1} DC to hide its sanctification from you. If the creature succeeds at its {@skill Deception|PC1} check, it is then temporarily immune to your Sense Holiness for 1 day."
+			]
+		},
+		{
+			"name": "Sense Unholiness",
+			"source": "LODM",
+			"remaster": true,
+			"page": 277,
+			"level": 8,
+			"featType": {
+				"archetype": [
+					"Exorcist"
+				]
+			},
+			"traits": [
+				"champion"
+			],
+			"prerequisites": "holy",
+			"entries": [
+				"You sense the truly wicked as a queasy or foreboding feeling. You can sense the presence of creatures with the {@trait unholy} trait within 120 feet. This functions as a vague sense, similar to humans' sense of smell. An {@trait unholy} creature using a disguise or otherwise trying to hide its presence attempts a {@skill Deception|PC1} check against your {@skill Perception|PC1} DC to hide its sanctification from you. If the creature succeeds at its {@skill Deception|PC1} check, it is then temporarily immune to your Sense Unholiness for 1 day."
+			]
+		},
+		{
+			"name": "Shield the Faithful",
+			"source": "LODM",
+			"remaster": true,
+			"page": 280,
+			"activity": {
+				"number": 1,
+				"unit": "action"
+			},
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"aura",
+				"divine",
+				"sanctified"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"frequency": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"You and those closest to you are protected by your deity's power. For 1 minute, you and all allies within 10 feet of you gain a +1 item bonus to AC and resistance 10 to spirit damage. In addition, when a creature adjacent to you hits you with a melee attack, or when a creature touches you or hits you with an unarmed attack, that creature takes 5 {@trait spirit} damage.",
+				"At 20th level, the spirit resistance increases to 15 and the spirit damage increases to 10."
+			],
+			"leadsTo": [
+				"Healing Sanctuary|LODM"
+			]
+		},
+		{
+			"name": "Spark of Immortality",
+			"source": "LODM",
+			"remaster": true,
+			"page": 283,
+			"level": 20,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"mythic"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"entries": [
+				"You have become a divine entity, no longer entirely mortal. You no longer age, and you die only when you reach {@condition dying|PC1|dying 5} ({@condition dying|PC1|dying 6} if you have {@feat Diehard|PC1}). Upon your death, your body and soul are transported to bask in the presence of your deity. Your god can decide to rebuild your mortal form and return you to the point of your death or some other safe location, or allow you to rest as an honored guest in their realm until you are needed once more. Typically, your god restores you if whatever quest you're undertaking, such as defeating a malevolent tyrant or returning a stolen artifact, remains incomplete."
+			]
+		},
+		{
+			"name": "Specialized Spirit Companion",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 14,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Spirit Companion|LODM}, {@feat Incredible Companion (Druid)|PC1}",
+			"entries": [
+				"Your animal companion gains a unique specialization, spirit-blessed. Thanks to the blessing bestowed upon it by the spirits of this world. If your animal companion already has the spirit-blessed specialization, it gains one additional specialization of your choice.",
+				"{@b Spirit-blessed:} Your companion is capable of harming wayward spirits, ghosts, and other {@trait incorporeal} creatures as easy as if they were made of flesh and bone. Your companion's Strikes all gain the effects of the {@item ghost touch} property rune."
+			],
+			"special": [
+				"You can select this feat up to three times. Each time, add a different specialization to your companion. It's first specialization must be spirit-blessed."
+			]
+		},
+		{
+			"name": "Spirit Companion",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Rivethun Involutionist"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Rivethun Involutionist Dedication|LODM}",
+			"entries": [
+				"You gain the service of a young animal companion, which has been blessed by the spirits of this world. If you already have an animal companion, your current animal companion becomes blessed by the spirits instead. This animal companion follows all the usual rules for animal companions. You can {@action Sustain|PC1} to activate your companion's latent blessing, as long as your animal companion is within 60 feet of you. When you activate this blessing, all damage dealt by your animal companion's Strikes deal {@trait spirit} damage, rather than the usual damage those Strikes would deal. This blessing remains active until the beginning of your next turn."
+			],
+			"leadsTo": [
+				"Specialized Spirit Companion|LODM"
+			]
+		},
+		{
+			"name": "Splinter Faith",
+			"source": "LODM",
+			"remaster": true,
+			"page": 9,
+			"level": 1,
+			"traits": [
+				"champion",
+				"cleric"
+			],
+			"entries": [
+				"Your faith in your deity is represented in an extremely unusual way that some might call heretical. When you select this feat, you should detail the fundamental tenets of your splinter faith, though it shouldn't affect the deity's edicts or anathema. Choose four domains. These domains must be chosen from among your deity's domains, your deity's alternate domains, and up to one domain that isn't on either list and isn't anathematic to your deity. Any domain spell you cast from a domain that isn't on either of your deity's lists is always heightened to 1 rank lower than usual for a {@trait focus} spell. For the purpose of abilities that depend on your deity's domains, the four domains you chose are your deity's domains, and any of your deity's domains you didn't choose are now among your deity's alternate domains."
+			],
+			"special": [
+				"Unless you take this feat at 1st level, changing the way you relate to your deity requires retraining, as described in the Changing Faith section. If you take this feat and previously benefited from any effect that requires a domain your splinter faith doesn't include, such as a domain spell from {@feat Domain Initiate|PC1}, you lose that effect.",
+				"At the GM's discretion, you can take this feat with other classes or archetypes that gain access to domains through a deity."
+			]
+		},
+		{
+			"name": "Stand for the Fallen",
+			"source": "LODM",
+			"remaster": true,
+			"page": 282,
+			"activity": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"level": 18,
+			"featType": {
+				"archetype": [
+					"Mortal Herald"
+				]
+			},
+			"traits": [
+				"archetype",
+				"concentrate",
+				"divine"
+			],
+			"prerequisites": "{@feat Mortal Herald Dedication|LODM}",
+			"trigger": "An ally takes damage that would bring them to 0 Hit Points.",
+			"entries": [
+				"You protect your allies at the cost of your own blood, but your deity shields you from the worst of the harm. {@action Stride|PC1} twice to be adjacent to the triggering ally.",
+				"You can {@action Burrow|PC1}, {@action Climb|PC1}, {@action Fly|PC1}, or {@action Swim|PC1} instead of Striding if you have the corresponding movement type. You then take the damage that would have brought your ally to 0 Hit Points, though you gain resistance to all damage against that damage equal to your level."
+			]
+		},
+		{
+			"name": "Tandem Auras",
+			"source": "LODM",
+			"remaster": true,
+			"page": 275,
+			"level": 12,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"You've learned how to maintain multiple auras at once, reinforcing them simultaneously. When you {@action Sustain|PC1} a battle aura, you can also {@action Sustain|PC1} a different battle aura you have active."
+			]
+		},
+		{
+			"name": "Tandem Onslaught",
+			"source": "LODM",
+			"remaster": true,
+			"page": 274,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Battle Harbinger"
+				]
+			},
+			"traits": [
+				"archetype"
+			],
+			"prerequisites": "{@feat Battle Harbinger Dedication|LODM}",
+			"entries": [
+				"You have trained your body and mind to work in tandem, and you can combine your combat and spellcasting prowess to better support yourself in battle. The first time each round that you successfully hit and deal damage to an enemy creature with a {@action Strike|PC1} using a weapon or unarmed attack, you can automatically {@action Sustain|PC1} a single battle aura that you currently have active, applying any additional effects that come with Sustaining the spell."
+			],
+			"leadsTo": [
+				"Empowered Onslaught|LODM"
+			]
+		},
+		{
+			"name": "Text Decoder",
+			"source": "LODM",
+			"remaster": true,
+			"page": 289,
+			"level": 4,
+			"featType": {
+				"archetype": [
+					"Palatine Detective"
+				]
+			},
+			"traits": [
+				"archetype",
+				"skill"
+			],
+			"prerequisites": "{@feat Palatine Detective Dedication|LODM}",
+			"entries": [
+				"Thanks to your constant involvement with cryptic texts, you have attained an almost-supernatural ability to decipher complex codes and understand ancient writings. You can always use {@skill Occultism|PC1} or {@skill Religion|PC1} when you {@action Decipher Writing|PC1}, no matter the subject matter. In addition, you can ignore language constraints when {@action Decipher Writing|PC1|Deciphering Writing}, and when you critically fail to {@action Decipher Writing|PC1}, you get a failure instead."
+			]
+		}
+	]
+}

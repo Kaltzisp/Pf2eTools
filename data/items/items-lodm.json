@@ -1,0 +1,37 @@
+{
+	"item": [
+		{
+			"name": "Razmiri Mask",
+			"source": "LODM",
+			"remaster": true,
+			"page": 290,
+			"type": "Item",
+			"level": 2,
+			"usage": "worn mask",
+			"category": "Worn",
+			"entries": [
+				"This mask is made of iron, though more potent versions crafted by powerful Razmiran priests can be made of {@item Silver (generic)||silver}, gold, or even porcelain. The wearer of this mask gains a +1 item bonus to {@skill Deception|PC1} checks to {@action Lie|PC1} or {@action Feint|PC1}.",
+				{
+					"type": "ability",
+					"name": "Call Upon Razmir's Benevolence",
+					"activity": {
+						"number": 2,
+						"unit": "action"
+					},
+					"traits": [
+						"concentrate",
+						"manipulate",
+						"occult"
+					],
+					"frequency": {
+						"number": 1,
+						"unit": "minute"
+					},
+					"entries": [
+						"You bend \"divine\" power to your will using the techniques taught you by the Razmiri priesthood. You grant a single target you touch a number of temporary Hit Points equal to twice your level that last for 24 hours. If the target was {@condition unconscious|PC1}, it regains consciousness and doesn't lose consciousness again due to Hit Point loss as long as it has temporary Hit Points from this effect remaining."
+					]
+				}
+			]
+		}
+	]
+}

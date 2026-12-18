@@ -88,5 +88,6 @@
 	"LOSK": "items-losk.json",
 	"SF1": "items-sf1.json",
 	"SF2": "items-sf2.json",
-	"SF3": "items-sf3.json"
+	"SF3": "items-sf3.json",
+	"LODM": "items-lodm.json"
 }

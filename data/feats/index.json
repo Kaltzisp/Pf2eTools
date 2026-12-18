@@ -64,5 +64,6 @@
 	"LORA": "feats-lora.json",
 	"CotT": "feats-cott.json",
 	"LOSK": "feats-losk.json",
-	"SF2": "feats-sf2.json"
+	"SF2": "feats-sf2.json",
+	"LODM": "feats-lodm.json"
 }
